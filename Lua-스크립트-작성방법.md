@@ -52,3 +52,25 @@ function suggest()
     return {} -- 아무것도 아닐때
 end
 ```
+
+### 3.1 entrypoint에서 사용할 수 있는 변수
+**workspace**:
+```
+workspace.dir = 현재 디렉토리
+```
+
+**args**:
+```
+args[1~n] = 입력된 argument
+```
+
+### 3.2 suggest에서 사용할 수 있는 변수
+**workspace**:
+```
+workspace.dir = 현재 디렉토리
+```
+
+**suggestId**:
+```
+suggestId = help.shfl에 추천한 name의 값
+```
