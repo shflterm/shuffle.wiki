@@ -74,3 +74,5 @@ workspace.dir = 현재 디렉토리
 ```
 suggestId = help.shfl에 추천한 name의 값
 ```
+
+### [3.3 Shuffle Lua Script API](https://github.com/shflterm/shuffle/wiki/Lua-API)
